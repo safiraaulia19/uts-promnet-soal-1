@@ -1,0 +1,17 @@
+.profil-img {
+  width: 250px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid whitesmoke;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+body {
+  padding-top: 56px;
+}
+
+section {
+  padding-top: 10px;
+  scroll-margin-top: 50px;
+}
